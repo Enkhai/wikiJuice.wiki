@@ -1,0 +1,1 @@
+[https://1drv.ms/u/s!AjOuZrePo-TBoWgS0lb4J74DOapG](wikiJuice Class Diagram)
